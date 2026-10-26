@@ -15,7 +15,7 @@ Priority: optional
 Maintainer: Karel Zimmer <info@karelzimmer.nl>
 Installed-Size: 690
 Homepage: https://karelzimmer.nl/en
-Description: Installation and management scripts by Karel Zimmer
+Description: installation and management scripts by Karel Zimmer
   Package kz contains scripts for installing and managing Debian and
   Debian-based systems such as Ubuntu.
   .
@@ -25,7 +25,7 @@ Description: Installation and management scripts by Karel Zimmer
   under Linux.
 Description-md5: 514ce9213e75a8c62b57103569d0c924
 Homepage-nl: https://karelzimmer.nl
-Description-nl: Installatie- en beheerscripts door Karel Zimmer
+Description-nl: installatie- en beheerscripts door Karel Zimmer
   Pakket kz bevat scripts voor het installeren en beheren van Debian en
   Debian-gebaseerde systemen zoals Ubuntu.
   .
