@@ -1,5 +1,10 @@
 #!/bin/bash
-# preinst script for kz
+# #############################################################################
+# SPDX-FileComment: preinst script for kz
+#
+# SPDX-FileCopyrightText: Karel Zimmer <info@karelzimmer.nl>
+# SPDX-License-Identifier: CC0-1.0
+# #############################################################################
 set -e
 
 if grep --quiet --regexp='Debian' /etc/os-release; then

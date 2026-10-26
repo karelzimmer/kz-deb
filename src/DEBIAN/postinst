@@ -1,5 +1,10 @@
 #!/bin/bash
-# postinst script for kz
+# #############################################################################
+# SPDX-FileComment: postinst script for kz
+#
+# SPDX-FileCopyrightText: Karel Zimmer <info@karelzimmer.nl>
+# SPDX-License-Identifier: CC0-1.0
+# #############################################################################
 set -e
 
 # Check if the preinst script flagged that the sources configuration was modified.
