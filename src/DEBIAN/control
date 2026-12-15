@@ -17,7 +17,7 @@ Installed-Size: 690
 Homepage: https://karelzimmer.nl/en
 Description: installation and management scripts by Karel Zimmer
   Package kz contains scripts for installing and managing Debian and
-  Debian-based systems such as Ubuntu.
+  Debian-based systems such as Ubuntu and Linux Mint.
   .
   For how to use this package see Checklist installation.
   .

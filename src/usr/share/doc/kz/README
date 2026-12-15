@@ -1,7 +1,8 @@
 What Is It ?
 ============
 Package kz, named after its creator, Karel Zimmer, contains scripts for
-installing and managing Debian and Debian-based systems such as Ubuntu.
+installing and managing Debian and Debian-based systems such as Ubuntu and
+Linux Mint.
 
 Also installs (dependencies)
 ============================
